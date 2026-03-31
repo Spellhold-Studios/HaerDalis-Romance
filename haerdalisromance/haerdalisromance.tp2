@@ -24,12 +24,13 @@ END
 
   // setup.tra contains in game texts as well as installation texts
   // and need to be converted
-  ACTION_DEFINE_ARRAY noconvert BEGIN END
-  ACTION_DEFINE_ARRAY reload BEGIN setup END
+  ACTION_DEFINE_ARRAY noconvert BEGIN setup END
+  ACTION_DEFINE_ARRAY reload BEGIN END
 
   LAF HANDLE_CHARSETS
     INT_VAR
       infer_charset = 1
+	  from_utf8 = 1
     STR_VAR
       tra_path = EVAL ~%MOD_FOLDER%/translations~
       // charset_table = charsets // Use HANDLE_CHARSETS built-in rule for charset choice
@@ -44,6 +45,9 @@ AUTO_TRA ~haerdalisromance/translations/%s~
 LANGUAGE ~English~
          ~English~
          ~haerdalisromance/translations/english/setup.tra~
+LANGUAGE ~Simplified Chinese~
+         ~schinese~
+         ~haerdalisromance/translations/schinese/setup.tra~
 
 // --------------------------------------------
 // haerdalisromance NPC Mod v2.0
