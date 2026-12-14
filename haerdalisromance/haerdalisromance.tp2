@@ -4,7 +4,7 @@
 // Basics
 BACKUP ~haerdalisromance/backup~
 AUTHOR ~kae@spellholdstudios.net~
-VERSION ~v2.2~
+VERSION ~v2.3~
 README ~haerdalisromance/translations/%LANGUAGE%/haerdalisromance_readme.html~
 
 ALWAYS
