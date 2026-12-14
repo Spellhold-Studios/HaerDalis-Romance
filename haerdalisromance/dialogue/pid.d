@@ -7668,12 +7668,12 @@ END
 
 IF ~~ LS_HDbathsex.arm2
 SAY @1948
-IF ~~ + LS_HDbathsex.hall
+IF ~~ + LS_HDbathsex.hall2
 END
 
 IF ~~ LS_HDbathsex.hips2
 SAY @1949
-IF ~~ + LS_HDbathsex.hall
+IF ~~ + LS_HDbathsex.hall2
 END
 
 IF ~~ LS_HDbathsex.hall2

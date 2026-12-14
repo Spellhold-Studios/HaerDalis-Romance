@@ -67,7 +67,7 @@ IF
     InParty("HaerDalis")
     Global("PlayerChoseEssence","GLOBAL",0)
     Global("LS_HaerDalisRomanceActive","GLOBAL",3) 
-    Global("LS_PChasbook","GLOBAL",1)
+    PartyHasItem("ls_book")
     Global("HaerdalisBio","GLOBAL",0)
 THEN
   RESPONSE #100

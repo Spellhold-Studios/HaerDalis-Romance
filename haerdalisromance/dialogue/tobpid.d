@@ -1564,12 +1564,7 @@ SAY @311
 + ~RandomNum(6,5) Global("LS_HaerDalisSex","GLOBAL",2)~ + @315 + LS_hdcomm.joy5
 + ~RandomNum(6,6) Global("LS_HaerDalisSex","GLOBAL",2)~ + @315 + LS_hdcomm.joy6
 
-+ ~RandomNum(6,1)~ + @22 + LS_hduncom.sigh1
-+ ~RandomNum(6,2)~ + @22 + LS_hduncom.sigh2
-+ ~RandomNum(6,3)~ + @22 + LS_hduncom.sigh3
-+ ~RandomNum(6,4)~ + @22 + LS_hduncom.sigh4
-+ ~RandomNum(6,5) Global("LS_HaerDalisSex","GLOBAL",2)~ + @22 + LS_hduncom.sigh5
-+ ~RandomNum(6,6) Global("LS_HaerDalisSex","GLOBAL",2)~ + @22 + LS_hduncom.sigh6
+++ @22 + LS_hdcomm.sigh1
 
 + ~RandomNum(8,1)~ + @316 + LS_hdcomm.love1
 + ~RandomNum(8,2)~ + @316 + LS_hdcomm.love2
@@ -1779,12 +1774,7 @@ SAY @25
 + ~RandomNum(6,5) Global("LS_HaerDalisSex","GLOBAL",2)~ + @315 + LS_hdcomm.joy5
 + ~RandomNum(6,6) Global("LS_HaerDalisSex","GLOBAL",2)~ + @315 + LS_hdcomm.joy6
 
-+ ~RandomNum(6,1)~ + @22 + LS_hduncom.sigh1
-+ ~RandomNum(6,2)~ + @22 + LS_hduncom.sigh2
-+ ~RandomNum(6,3)~ + @22 + LS_hduncom.sigh3
-+ ~RandomNum(6,4)~ + @22 + LS_hduncom.sigh4
-+ ~RandomNum(6,5) Global("LS_HaerDalisSex","GLOBAL",2)~ + @22 + LS_hduncom.sigh5
-+ ~RandomNum(6,6) Global("LS_HaerDalisSex","GLOBAL",2)~ + @22 + LS_hduncom.sigh6
+++ @22 + LS_hdcomm.sigh1
 
 + ~RandomNum(8,1)~ + @316 + LS_hdcomm.love1
 + ~RandomNum(8,2)~ + @316 + LS_hdcomm.love2
